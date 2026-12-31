@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/cover.webp" alt="صوت: احكي، والنص بينكتب محل المؤشّر" width="100%">
+  <img src="docs/images/cover.webp" alt="صوت: احكي، وهو بيكتب عنك" width="100%">
 </p>
 
 <div dir="rtl">
