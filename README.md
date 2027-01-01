@@ -8,6 +8,8 @@
 
 <p align="center">رسالة طويلة، ملاحظة سريعة، أو فكرة بدك تلحقها قبل ما تطير.<br><b>صوت بيكتبها عنك على ويندوز:</b> بتكبس اختصار، بتحكي، والنص بينزل محل ما كنت واقف.</p>
 
+<p align="center"><b><a href="https://github.com/AbdAlm10/sawt/releases/latest">نزّله لويندوز</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/AbdAlm10/sawt">الكود المصدر</a></b></p>
+
 ## شوفه وهو عم يكتب
 
 <p align="center">
